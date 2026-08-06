@@ -5,32 +5,40 @@
    ============================================================ */
 
 :root {
-  /* ── Brand Colours ── */
-  --red:        #c0251a;   /* Primary CTA, badges, accents */
-  --red-dark:   #8f1b12;   /* Hover state for red */
-  --gold:       #b8953a;   /* Luxury accent */
-  --gold-light: #d4ad57;   /* Lighter gold for hero text */
-  --navy:       #10183a;   /* Dark backgrounds, sidebar */
-  --navy-mid:   #1d2852;   /* Secondary dark surface */
+  /* ── Brand Colours (refined, premium travel-goods palette) ── */
+  --red:        #9c2b28;   /* Primary CTA, badges, accents — deepened to a wine-red, less generic */
+  --red-dark:   #741f1d;   /* Hover state for red */
+  --gold:       #a8842a;   /* Luxury accent — slightly muted for a more refined feel */
+  --gold-light: #cba14a;   /* Lighter gold for hero text */
+  --gold-text:  #866a22;   /* Darker gold — WCAG AA-compliant (4.8:1) for small text on light backgrounds */
+  --navy:       #0c1128;   /* Dark backgrounds, sidebar — deepened for more contrast/authority */
+  --navy-mid:   #171f45;   /* Secondary dark surface */
 
   /* ── Neutral Palette ── */
-  --ink:        #0e0e0e;   /* Primary text */
-  --ink-mid:    #2a2a2a;   /* Secondary text */
-  --ink-light:  #6b6b6b;   /* Muted / placeholder text */
-  --paper:      #f9f7f4;   /* Warm off-white background */
-  --paper-dark: #f0ece6;   /* Slightly darker warm surface */
+  --ink:        #14141a;   /* Primary text — softened off-black, easier on the eye than pure black */
+  --ink-mid:    #33333c;   /* Secondary text */
+  --ink-light:  #6b6b74;   /* Muted / placeholder text */
+  --paper:      #faf8f5;   /* Warm off-white background */
+  --paper-dark: #efeae2;   /* Slightly darker warm surface */
   --white:      #ffffff;
 
   /* ── Utility ── */
-  --border:     rgba(14, 14, 14, 0.09);
+  --border:     rgba(20, 20, 26, 0.09);
   --success:    #16a34a;
   --warn:       #d97706;
   --danger:     #dc2626;
+
+  /* ── Elevation ── */
+  --shadow-sm:  0 2px 8px rgba(12, 17, 40, 0.06);
+  --shadow-md:  0 10px 32px rgba(12, 17, 40, 0.10);
+  --shadow-lg:  0 20px 56px rgba(12, 17, 40, 0.16);
+  --shadow-gold: 0 8px 24px rgba(168, 132, 42, 0.28);
 
   /* ── Typography ── */
   --font-body:    'Outfit', sans-serif;
   --font-display: 'Playfair Display', serif;
   --font-brand:   'Bebas Neue', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Courier New', monospace; /* shipping-label / manifest utility face */
 
   /* ── Layout ── */
   --section-pad: 100px 6%;

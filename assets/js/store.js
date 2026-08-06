@@ -247,7 +247,7 @@ if (cursorDot && cursorRing) {
 }
 
 // ── ANIMATION ENGINE ──────────────────────────────────────────
-const allRevealSelectors = '.reveal,.reveal-left,.reveal-right,.reveal-scale,.section-label,.trusted-chip';
+const allRevealSelectors = '.reveal,.reveal-left,.reveal-right,.reveal-scale,.reveal-clip,.section-label,.trusted-chip';
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add('in'); revealObserver.unobserve(e.target); });
 }, { threshold: 0.12, rootMargin: '0px 0px -48px 0px' });
@@ -315,6 +315,13 @@ const headingObserver = new IntersectionObserver(entries => {
 
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll(allRevealSelectors).forEach(el => revealObserver.observe(el));
+
+  // Fail-safe: if anything is still hidden after 2.5s (e.g. a stale/mismatched
+  // JS file elsewhere on the page, or an edge-case the observer missed),
+  // force it visible rather than leaving it permanently blank.
+  setTimeout(() => {
+    document.querySelectorAll(allRevealSelectors).forEach(el => el.classList.add('in'));
+  }, 2500);
   const chips = document.querySelectorAll('.trusted-chip');
   chips.forEach((c, i) => { c.style.transitionDelay = (i * 100) + 'ms'; });
   document.querySelectorAll('.about-stat-n, .hero-stat-n, .gs-n, .mfg-sc-n').forEach(el => {

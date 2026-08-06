@@ -162,7 +162,7 @@ function renderImagePreview(containerId, images, onRemove) {
   container.innerHTML = images.map((src, i) => `
     <div class="img-preview-item" style="position:relative;width:80px;height:80px;display:inline-block;margin:4px;">
       <img src="${src}" style="width:80px;height:80px;object-fit:cover;border-radius:4px;border:1px solid #ddd;">
-      <button onclick="${onRemove}(${i})" style="position:absolute;top:-6px;right:-6px;background:#c0251a;color:#fff;border:none;border-radius:50%;width:20px;height:20px;font-size:13px;cursor:pointer;line-height:20px;text-align:center;padding:0;font-weight:bold;">×</button>
+      <button onclick="${onRemove}(${i})" style="position:absolute;top:-6px;right:-6px;background:#9c2b28;color:#fff;border:none;border-radius:50%;width:20px;height:20px;font-size:13px;cursor:pointer;line-height:20px;text-align:center;padding:0;font-weight:bold;">×</button>
     </div>`).join('');
 }
 

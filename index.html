@@ -4,10 +4,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Spinnerz Globe — Premium Corporate Bags & Luggage Manufacturer</title>
+  <meta name="description" content="Spinnerz Globe Pvt. Ltd. is a trusted manufacturer and exporter of premium bags and luggage, serving 500+ corporate clients across 28+ countries with hard luggage, soft luggage, backpacks, vanity cases and more.">
+  <link rel="canonical" href="https://www.spinnerz.co.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spinnerz Globe">
+  <meta property="og:url" content="https://www.spinnerz.co.in/">
+  <meta property="og:title" content="Spinnerz Globe — Premium Corporate Bags & Luggage Manufacturer">
+  <meta property="og:description" content="Spinnerz Globe Pvt. Ltd. is a trusted manufacturer and exporter of premium bags and luggage, serving 500+ corporate clients across 28+ countries with hard luggage, soft luggage, backpacks, vanity cases and more.">
+  <meta property="og:image" content="https://www.spinnerz.co.in/assets/images/hero-bags.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spinnerz Globe — Premium Corporate Bags & Luggage Manufacturer">
+  <meta name="twitter:description" content="Spinnerz Globe Pvt. Ltd. is a trusted manufacturer and exporter of premium bags and luggage, serving 500+ corporate clients across 28+ countries with hard luggage, soft luggage, backpacks, vanity cases and more.">
+  <meta name="twitter:image" content="https://www.spinnerz.co.in/assets/images/hero-bags.jpg">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/store.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Spinnerz Globe Pvt. Ltd.",
+    "alternateName": "Spinnerz",
+    "url": "https://www.spinnerz.co.in/",
+    "logo": "https://www.spinnerz.co.in/assets/images/spinnerz-logo-nobg.png",
+    "image": "https://www.spinnerz.co.in/assets/images/hero-bags.jpg",
+    "description": "Spinnerz Globe Pvt. Ltd. is a manufacturer and exporter of premium bags and luggage, serving corporate clients across 28+ countries.",
+    "email": "info@spinnerz.co.in",
+    "telephone": "+91-9892211065",
+    "sameAs": [
+      "https://twitter.com/spinnerzglobe",
+      "https://linkedin.com/company/spinnerzglobe",
+      "https://youtube.com/@spinnerzglobe",
+      "https://instagram.com/spinnerzglobe"
+    ]
+  }
+  </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NBHCHT88DB"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -44,7 +81,7 @@
       </svg>
       <span>SPINNERZ</span>
     </div>
-    <button class="mob-close" onclick="closeMobMenu()">✕</button>
+    <button class="mob-close" onclick="closeMobMenu()" aria-label="Close menu">✕</button>
   </div>
   <ul class="mob-nav-links">
     <li><a href="#hero-section" onclick="closeMobMenu()">Home</a></li>
@@ -126,7 +163,7 @@
     <h2 class="section-title">See Spinnerz Globe <em>in Action</em></h2>
     <p class="section-desc" style="margin:0 auto;">From our state-of-the-art manufacturing facility to premium corporate gifting — experience the Spinnerz difference.</p>
     <div class="video-showcase">
-      <video controls playsinline poster="assets/images/hero-bags.png" preload="none">
+      <video controls playsinline poster="assets/images/hero-bags.jpg" preload="none">
         <source src="assets/videos/spinnerz-brand.mp4" type="video/mp4">
       </video>
     </div>
@@ -216,161 +253,118 @@
   </div>
 
   <style>
-    .prod-slider-wrap { position:relative; overflow:hidden; margin-top:40px; }
-    .prod-slider-track { display:flex; gap:24px; transition:transform 0.5s cubic-bezier(.4,0,.2,1); will-change:transform; }
-    .prod-slide-card {
-      flex: 0 0 calc((100% - 48px) / 3);
-      background: var(--surface-2, #f5f5f3);
-      border-radius: 20px;
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 190px;
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .bento-tile {
+      position: relative;
       overflow: hidden;
-      cursor: pointer;
-      transition: transform .3s, box-shadow .3s;
-      display: flex;
-      flex-direction: column;
+      display: block;
+      text-decoration: none;
+      background: var(--ink);
+      transition: transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s ease;
     }
-    .prod-slide-card:hover { transform: translateY(-6px); box-shadow: 0 20px 48px rgba(0,0,0,.12); }
-    .prod-slide-img {
-      width: 100%; height: 220px;
-      position: relative; overflow: hidden; flex-shrink: 0;
-      background: #e8e8e6;
-      display: flex; align-items: center; justify-content: center; font-size: 72px;
+    .bento-tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .bento-tile.reveal-clip { transition: transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s ease, clip-path 1s cubic-bezier(.77,0,.18,1); }
+    .bento-large { grid-column: span 2; grid-row: span 2; }
+    .bento-tall  { grid-row: span 2; }
+
+    .bento-img {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; transition: transform .6s cubic-bezier(.16,1,.3,1);
     }
-    .prod-slide-photo { width:100%; height:100%; object-fit:cover; display:block; }
-    .prod-slide-num {
-      position: absolute; top: 16px; left: 20px;
-      font-family: var(--font-display); font-size: 36px; font-weight: 700;
-      color: rgba(255,255,255,.35); line-height: 1; z-index: 1;
+    .bento-tile:hover .bento-img { transform: scale(1.06); }
+
+    .bento-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(10,10,10,.88) 0%, rgba(10,10,10,.35) 45%, rgba(10,10,10,.05) 70%);
     }
-    .prod-slide-body { padding: 20px 22px 24px; display:flex; flex-direction:column; flex:1; }
-    .prod-slide-cat { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--red); margin-bottom: 6px; }
-    .prod-slide-name { font-family: var(--font-display); font-size: 18px; font-weight: 500; color: var(--ink); margin: 0 0 10px; line-height: 1.3; }
-    .prod-slide-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; flex:1; align-content:flex-start; }
-    .prod-slide-tags span { font-size: 11px; border: 1px solid var(--border,#e5e5e3); border-radius: 20px; padding: 3px 10px; color: var(--ink-light); }
-    .prod-slide-cta { font-size: 13px; font-weight: 600; color: var(--red); text-decoration: none; letter-spacing:.02em; margin-top:auto; }
-    .prod-slider-nav { display:flex; justify-content:center; align-items:center; gap:16px; margin-top:28px; }
-    .prod-slider-btn { width:36px; height:36px; border-radius:50%; border:1.5px solid var(--border,#ddd); background:#fff; cursor:pointer; font-size:16px; display:flex; align-items:center; justify-content:center; transition:all .2s; }
-    .prod-slider-btn:hover { background:var(--red); color:#fff; border-color:var(--red); }
-    .prod-slider-dots { display:flex; gap:8px; }
-    .prod-slider-dot { width:10px; height:10px; border-radius:50%; background:var(--border,#ddd); border:none; cursor:pointer; padding:0; transition:background .3s,transform .3s; }
-    .prod-slider-dot.active { background:var(--red); transform:scale(1.3); }
-    @media(max-width:900px){
-      .prod-slide-card { flex: 0 0 calc((100% - 24px) / 2); }
+
+    .bento-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 20px; color: #fff; }
+    .bento-cat  { font-family: var(--font-mono, monospace); font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 6px; }
+    .bento-name { font-family: var(--font-display); font-weight: 400; font-size: 16px; line-height: 1.25; margin: 0 0 10px; }
+    .bento-large .bento-name { font-size: 26px; }
+    .bento-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .bento-tags span { font-size: 10px; border: 1px solid rgba(255,255,255,.3); border-radius: 20px; padding: 3px 10px; color: rgba(255,255,255,.85); }
+    .bento-cta  { font-size: 12px; font-weight: 600; letter-spacing: .5px; color: #fff; }
+
+    @media (max-width: 900px) {
+      .bento-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+      .bento-large { grid-column: span 2; grid-row: span 2; }
+      .bento-tall  { grid-row: span 1; }
     }
-    @media(max-width:600px){
-      .prod-slide-card { flex: 0 0 calc(100% - 32px); }
-      .prod-slider-wrap { margin-left:-16px; margin-right:-16px; padding:0 16px; overflow:hidden; }
+    @media (max-width: 560px) {
+      .bento-grid { grid-template-columns: 1fr; grid-auto-rows: 260px; }
+      .bento-large, .bento-tall { grid-column: span 1; grid-row: span 1; }
     }
   </style>
 
-  <div class="prod-slider-wrap" id="all-products">
-    <div class="prod-slider-track" id="prodTrack">
-      <div class="prod-slide-card">
-        <div class="prod-slide-img pi-hl"><span class="prod-slide-num">01</span><img loading="lazy" src="assets/images/slider-hard-luggage.png" alt="APLUS Hard Shell Collection" class="prod-slide-photo"></div>
-        <div class="prod-slide-body">
-          <div class="prod-slide-cat">Hard Luggage</div>
-          <h3 class="prod-slide-name">APLUS Hard Shell Collection</h3>
-          <div class="prod-slide-tags"><span>Polycarbonate + ABS</span><span>360° Spinner Wheels</span><span>TSA Lock</span><span>Aluminium Handle</span></div>
-          <a href="https://wa.me/919892211065" target="_blank" class="prod-slide-cta">Get Quote →</a>
-        </div>
+  <div class="bento-grid" id="all-products">
+    <a class="bento-tile bento-large reveal-clip" style="transition-delay:0ms" href="products.html?cat=Hard%20Luggage">
+      <img loading="lazy" src="assets/images/slider-hard-luggage.jpg" alt="APLUS Hard Shell Collection" class="bento-img">
+      <div class="bento-overlay"></div>
+      <div class="bento-body">
+        <div class="bento-cat">01 — Hard Luggage</div>
+        <h3 class="bento-name">APLUS Hard Shell Collection</h3>
+        <div class="bento-tags"><span>Polycarbonate + ABS</span><span>360° Spinner Wheels</span><span>TSA Lock</span><span>Aluminium Handle</span></div>
+        <span class="bento-cta">Get Quote →</span>
       </div>
-      <div class="prod-slide-card">
-        <div class="prod-slide-img pi-sl"><span class="prod-slide-num">02</span><img loading="lazy" src="assets/images/slider-soft-luggage.png" alt="APLUS Soft Trolley Collection" class="prod-slide-photo"></div>
-        <div class="prod-slide-body">
-          <div class="prod-slide-cat">Soft Luggage</div>
-          <h3 class="prod-slide-name">APLUS Soft Trolley Collection</h3>
-          <div class="prod-slide-tags"><span>Water-Resistant Fabric</span><span>Expandable Compartments</span><span>Premium Zippers</span></div>
-          <a href="https://wa.me/919892211065" target="_blank" class="prod-slide-cta">Get Quote →</a>
-        </div>
+    </a>
+
+    <a class="bento-tile bento-tall reveal-clip" style="transition-delay:80ms" href="products.html?cat=Soft+Luggage">
+      <img loading="lazy" src="assets/images/slider-soft-luggage.jpg" alt="APLUS Soft Trolley Collection" class="bento-img">
+      <div class="bento-overlay"></div>
+      <div class="bento-body">
+        <div class="bento-cat">02 — Soft Luggage</div>
+        <h3 class="bento-name">APLUS Soft Trolley Collection</h3>
+        <span class="bento-cta">Get Quote →</span>
       </div>
-      <div class="prod-slide-card">
-        <div class="prod-slide-img pi-tb"><span class="prod-slide-num">03</span><img loading="lazy" src="assets/images/slider-duffle-luggage.png" alt="Trolley Overnighters & Duffle Bags" class="prod-slide-photo"></div>
-        <div class="prod-slide-body">
-          <div class="prod-slide-cat">Duffle Bags</div>
-          <h3 class="prod-slide-name">Trolley Overnighters & Duffle Bags</h3>
-          <div class="prod-slide-tags"><span>Trolley Overnighter</span><span>Trolley Duffle</span><span>Shoe Compartment</span></div>
-          <a href="https://wa.me/919892211065" target="_blank" class="prod-slide-cta">Get Quote →</a>
-        </div>
+    </a>
+
+    <a class="bento-tile reveal-clip" style="transition-delay:160ms" href="products.html">
+      <img loading="lazy" src="assets/images/slider-duffle-luggage.jpg" alt="Trolley Overnighters & Duffle Bags" class="bento-img">
+      <div class="bento-overlay"></div>
+      <div class="bento-body">
+        <div class="bento-cat">03 — Duffle Bags</div>
+        <h3 class="bento-name">Overnighters & Duffle Bags</h3>
+        <span class="bento-cta">Get Quote →</span>
       </div>
-      <div class="prod-slide-card">
-        <div class="prod-slide-img pi-lb"><span class="prod-slide-num">04</span><img loading="lazy" src="assets/images/slider-laptop-luggage.png" alt="Executive Laptop Backpacks" class="prod-slide-photo"></div>
-        <div class="prod-slide-body">
-          <div class="prod-slide-cat">Laptop Backpacks</div>
-          <h3 class="prod-slide-name">Executive Laptop Backpacks</h3>
-          <div class="prod-slide-tags"><span>15.6" Laptop Sleeve</span><span>USB Port</span><span>Anti-Theft</span><span>Water-Resistant</span></div>
-          <a href="https://wa.me/919892211065" target="_blank" class="prod-slide-cta">Get Quote →</a>
-        </div>
+    </a>
+
+    <a class="bento-tile reveal-clip" style="transition-delay:240ms" href="products.html?cat=Backpacks">
+      <img loading="lazy" src="assets/images/slider-laptop-luggage.jpg" alt="Executive Laptop Backpacks" class="bento-img">
+      <div class="bento-overlay"></div>
+      <div class="bento-body">
+        <div class="bento-cat">04 — Laptop Backpacks</div>
+        <h3 class="bento-name">Executive Laptop Backpacks</h3>
+        <span class="bento-cta">Get Quote →</span>
       </div>
-      <div class="prod-slide-card">
-        <div class="prod-slide-img pi-of"><span class="prod-slide-num">05</span><img loading="lazy" src="assets/images/slider-office-luggage.png" alt="Executive Laptop Office Bags" class="prod-slide-photo"></div>
-        <div class="prod-slide-body">
-          <div class="prod-slide-cat">Laptop Office Bags</div>
-          <h3 class="prod-slide-name">Executive Leather Office Bags</h3>
-          <div class="prod-slide-tags"><span>Leather Finish</span><span>15.6" Laptop</span><span>Padded Strap</span><span>Organiser Pockets</span></div>
-          <a href="https://wa.me/919892211065" target="_blank" class="prod-slide-cta">Get Quote →</a>
-        </div>
+    </a>
+
+    <a class="bento-tile reveal-clip" style="transition-delay:320ms" href="products.html">
+      <img loading="lazy" src="assets/images/slider-office-luggage.jpg" alt="Executive Leather Office Bags" class="bento-img">
+      <div class="bento-overlay"></div>
+      <div class="bento-body">
+        <div class="bento-cat">05 — Laptop Office Bags</div>
+        <h3 class="bento-name">Executive Leather Office Bags</h3>
+        <span class="bento-cta">Get Quote →</span>
       </div>
-      <div class="prod-slide-card">
-        <div class="prod-slide-img pi-vc"><span class="prod-slide-num">06</span><img loading="lazy" src="assets/images/slider-vanity-luggage.jpg" alt="Luxury Quilted Vanity Cases" class="prod-slide-photo"></div>
-        <div class="prod-slide-body">
-          <div class="prod-slide-cat">Vanity Cases</div>
-          <h3 class="prod-slide-name">Luxury Quilted Vanity Cases</h3>
-          <div class="prod-slide-tags"><span>Quilted Finish</span><span>Built-in Mirror</span><span>Removable Trays</span><span>Premium Hardware</span></div>
-          <a href="https://wa.me/919892211065" target="_blank" class="prod-slide-cta">Get Quote →</a>
-        </div>
+    </a>
+
+    <a class="bento-tile reveal-clip" style="transition-delay:400ms" href="products.html?cat=Vanity+Cases">
+      <img loading="lazy" src="assets/images/slider-vanity-luggage.jpg" alt="Luxury Quilted Vanity Cases" class="bento-img">
+      <div class="bento-overlay"></div>
+      <div class="bento-body">
+        <div class="bento-cat">06 — Vanity Cases</div>
+        <h3 class="bento-name">Luxury Quilted Vanity Cases</h3>
+        <span class="bento-cta">Get Quote →</span>
       </div>
-    </div>
+    </a>
   </div>
-
-  <div class="prod-slider-nav">
-    <button class="prod-slider-btn" id="prodPrev">&#8592;</button>
-    <div class="prod-slider-dots" id="prodDots"></div>
-    <button class="prod-slider-btn" id="prodNext">&#8594;</button>
-  </div>
-
-  <script>
-  (function(){
-    const track = document.getElementById('prodTrack');
-    const dotsEl = document.getElementById('prodDots');
-    const cards = Array.from(track.querySelectorAll('.prod-slide-card'));
-    let current = 0;
-
-    function pv(){ return window.innerWidth<=600?1:window.innerWidth<=900?2:3; }
-    function pg(){ return Math.ceil(cards.length/pv()); }
-
-    function buildDots(){
-      dotsEl.innerHTML='';
-      for(let i=0;i<pg();i++){
-        const d=document.createElement('button');
-        d.className='prod-slider-dot'+(i===0?' active':'');
-        d.onclick=()=>goTo(i);
-        dotsEl.appendChild(d);
-      }
-    }
-
-    function goTo(page){
-      current=(page+pg())%pg();
-      const gap=24, cardW=cards[0].offsetWidth;
-      track.style.transform=`translateX(-${current*pv()*(cardW+gap)}px)`;
-      dotsEl.querySelectorAll('.prod-slider-dot').forEach((d,i)=>d.classList.toggle('active',i===current));
-    }
-
-    document.getElementById('prodPrev').onclick=()=>goTo(current-1);
-    document.getElementById('prodNext').onclick=()=>goTo(current+1);
-
-    let timer=setInterval(()=>goTo(current+1),3500);
-    track.addEventListener('mouseenter',()=>clearInterval(timer));
-    track.addEventListener('mouseleave',()=>{timer=setInterval(()=>goTo(current+1),3500);});
-
-    let tx=0;
-    track.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;},{passive:true});
-    track.addEventListener('touchend',e=>{
-      if(Math.abs(tx-e.changedTouches[0].clientX)>40) goTo(tx>e.changedTouches[0].clientX?current+1:current-1);
-    },{passive:true});
-
-    window.addEventListener('resize',()=>{current=0;buildDots();goTo(0);});
-    buildDots();
-  })();
-  </script>
 
 </section>
 
@@ -663,7 +657,7 @@
 <div class="toast" id="toast"></div>
 
 <!-- WHATSAPP FLOAT -->
-<a href="https://wa.me/919892211065" target="_blank" class="wa-float" title="Chat on WhatsApp">
+<a href="https://wa.me/919892211065" target="_blank" class="wa-float" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 </a>
 
@@ -699,5 +693,6 @@ if (!window.matchMedia('(pointer: coarse)').matches) {
   });
 }
 </script>
+  <script src="assets/js/enhance.js"></script>
 </body>
 </html>

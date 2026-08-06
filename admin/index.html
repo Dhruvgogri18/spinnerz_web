@@ -9,16 +9,16 @@
   <link rel="stylesheet" href="css/admin.css">
   <style>
     .img-upload-area{border:2px dashed #ddd;border-radius:6px;padding:20px;text-align:center;cursor:pointer;transition:border-color .2s;background:#fafafa;}
-    .img-upload-area:hover{border-color:#c0251a;}
+    .img-upload-area:hover{border-color:#9c2b28;}
     .img-upload-area input[type=file]{display:none;}
     .img-preview-grid{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
     .img-preview-item{position:relative;width:80px;height:80px;}
     .img-preview-item img{width:100%;height:100%;object-fit:cover;border-radius:4px;border:1px solid #ddd;}
-    .img-preview-item .remove-img{position:absolute;top:-6px;right:-6px;background:#c0251a;color:#fff;border:none;border-radius:50%;width:18px;height:18px;font-size:11px;cursor:pointer;line-height:18px;text-align:center;padding:0;}
+    .img-preview-item .remove-img{position:absolute;top:-6px;right:-6px;background:#9c2b28;color:#fff;border:none;border-radius:50%;width:18px;height:18px;font-size:11px;cursor:pointer;line-height:18px;text-align:center;padding:0;}
     /* Group preview panel */
     .group-preview{background:#f8f9ff;border:1.5px solid #d0d5e8;border-radius:6px;padding:14px;margin-top:10px;display:none;}
     .group-preview.visible{display:block;}
-    .group-preview-title{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#6b6b6b;font-weight:600;margin-bottom:10px;}
+    .group-preview-title{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#6b6b74;font-weight:600;margin-bottom:10px;}
     .group-preview-items{display:flex;flex-wrap:wrap;gap:10px;}
     .group-preview-item{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;}
     .group-preview-img{width:56px;height:56px;object-fit:cover;border-radius:4px;border:1px solid #ddd;background:#eee;}
@@ -50,7 +50,7 @@
         <button class="l-btn" onclick="attemptLogin()">Sign In →</button>
         <br>
         <a class="back-link" href="../index.html">← Back to Store</a>
-        <p class="l-hint">Default password: <code>spinnerz2025</code> &nbsp;|&nbsp; Change it in Settings after login.</p>
+        <p class="l-hint">Forgot your password? Contact your site administrator.</p>
       </div>
     </div>
   </div>
@@ -246,7 +246,7 @@
                       <div class="img-upload-area" onclick="document.getElementById('pImages').click()">
                         <input type="file" id="pImages" multiple accept="image/*" onchange="handleImageSelect('pImages','pImagesPreview')">
                         <div style="font-size:28px;margin-bottom:6px;">📁</div>
-                        <div style="font-size:13px;color:#6b6b6b;">Click to upload images</div>
+                        <div style="font-size:13px;color:#6b6b74;">Click to upload images</div>
                         <div style="font-size:11px;color:#aaa;margin-top:4px;">PNG, JPG, WEBP — multiple allowed</div>
                       </div>
                       <div class="img-preview-grid" id="pImagesPreview"></div>
@@ -383,7 +383,7 @@
           <div class="img-upload-area" onclick="document.getElementById('editImages').click()">
             <input type="file" id="editImages" multiple accept="image/*" onchange="handleImageSelect('editImages','editImagesPreview')">
             <div style="font-size:24px;margin-bottom:4px;">📁</div>
-            <div style="font-size:13px;color:#6b6b6b;">Click to upload new images</div>
+            <div style="font-size:13px;color:#6b6b74;">Click to upload new images</div>
           </div>
           <div class="img-preview-grid" id="editImagesPreview"></div>
         </div>

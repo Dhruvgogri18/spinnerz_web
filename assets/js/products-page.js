@@ -40,7 +40,7 @@ function buildSidebar() {
   const cl = document.getElementById('categoryList');
   if (cl) {
     cl.innerHTML = cats.map(cat => `
-      <div class="sb-category ${cat === 'All' ? 'active' : ''}" onclick="setCategory('${cat}', this)">
+      <div class="sb-category ${cat === activeCategory ? 'active' : ''}" onclick="setCategory('${cat}', this)">
         <span>${cat}</span>
         <span class="count">${cat === 'All' ? products.length : (counts[cat] || 0)}</span>
       </div>
@@ -136,7 +136,7 @@ function renderProducts(products) {
     const priceHtml = p.price
       ? `<div class="prod-price-row" style="margin-bottom:6px;">
            <strong style="font-size:15px;">₹${Number(p.price).toLocaleString()}</strong>
-           ${p.origPrice ? `<span style="font-size:12px;color:#6b6b6b;text-decoration:line-through;margin-left:6px;">₹${Number(p.origPrice).toLocaleString()}</span>` : ''}
+           ${p.origPrice ? `<span style="font-size:12px;color:#6b6b74;text-decoration:line-through;margin-left:6px;">₹${Number(p.origPrice).toLocaleString()}</span>` : ''}
          </div>`
       : '';
 
@@ -208,7 +208,7 @@ function openProduct(id) {
   if (colorsEl) {
     colorsEl.innerHTML = getRelatedColors(p, allProds).map(c =>
       `<div class="modal-color-btn ${c.name === p.color ? 'active' : ''}" style="background:${c.hex}" title="${c.name}" onclick="switchColor(${c.id})"></div>`
-    ).join('') || '<span style="font-size:12px;color:#6b6b6b;">See enquiry for colour options</span>';
+    ).join('') || '<span style="font-size:12px;color:#6b6b74;">See enquiry for colour options</span>';
   }
 
   // Features as tags
@@ -228,7 +228,7 @@ function openProduct(id) {
   if (sizesEl) {
     const sizes = Array.isArray(p.sizes) ? p.sizes : (p.sizes ? p.sizes.split(',').map(s=>s.trim()).filter(Boolean) : []);
     if (sizes.length) {
-      sizesEl.innerHTML = `<div style="margin:10px 0 8px;"><span style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#6b6b6b;">Available Sizes</span><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">${sizes.map(s=>`<span style="border:1.5px solid #0e0e0e;border-radius:4px;padding:3px 10px;font-size:12px;font-weight:600;">${s}</span>`).join('')}</div></div>`;
+      sizesEl.innerHTML = `<div style="margin:10px 0 8px;"><span style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#6b6b74;">Available Sizes</span><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">${sizes.map(s=>`<span style="border:1.5px solid #14141a;border-radius:4px;padding:3px 10px;font-size:12px;font-weight:600;">${s}</span>`).join('')}</div></div>`;
     } else { sizesEl.innerHTML = ''; }
   }
 
@@ -242,7 +242,7 @@ function openProduct(id) {
   }
   if (priceEl) {
     priceEl.innerHTML = p.price
-      ? `<span style="font-size:22px;font-weight:700;color:#0e0e0e;">₹${Number(p.price).toLocaleString()}</span>${p.origPrice ? `<span style="font-size:14px;color:#6b6b6b;text-decoration:line-through;margin-left:10px;">₹${Number(p.origPrice).toLocaleString()}</span>` : ''}`
+      ? `<span style="font-size:22px;font-weight:700;color:#14141a;">₹${Number(p.price).toLocaleString()}</span>${p.origPrice ? `<span style="font-size:14px;color:#6b6b74;text-decoration:line-through;margin-left:10px;">₹${Number(p.origPrice).toLocaleString()}</span>` : ''}`
       : '';
   }
 
@@ -282,6 +282,30 @@ function closeSidebar() { document.getElementById('sidebar').classList.remove('o
 document.getElementById('productModal').addEventListener('click', e => { if (e.target === document.getElementById('productModal')) closeModal(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
+// ── PRODUCT IMAGE ZOOM ──────────────────────────────────────────
+(function () {
+  const wrap = document.getElementById('modalImgZoomWrap');
+  const img  = document.getElementById('modalMainImg');
+  if (!wrap || !img) return;
+
+  wrap.addEventListener('click', () => wrap.classList.toggle('zoomed'));
+  wrap.addEventListener('mousemove', e => {
+    if (!wrap.classList.contains('zoomed')) return;
+    const r = wrap.getBoundingClientRect();
+    const px = ((e.clientX - r.left) / r.width) * 100;
+    const py = ((e.clientY - r.top) / r.height) * 100;
+    img.style.transformOrigin = px + '% ' + py + '%';
+  });
+  wrap.addEventListener('mouseleave', () => wrap.classList.remove('zoomed'));
+})();
+// Reset zoom whenever a different product/image is opened
+const _origOpenProduct = openProduct;
+openProduct = function (id) {
+  const wrap = document.getElementById('modalImgZoomWrap');
+  if (wrap) wrap.classList.remove('zoomed');
+  return _origOpenProduct(id);
+};
+
 // ── CUSTOM CURSOR ─────────────────────────────────────────────
 const cursorDot  = document.getElementById('cursor');
 const cursorRing = document.getElementById('cursor-ring');
@@ -300,6 +324,11 @@ if (cursorDot && cursorRing) {
 
 // ── INIT ──────────────────────────────────────────────────────
 (async () => {
+  // Deep-link support: products.html?cat=Hard+Luggage pre-selects that category
+  const params = new URLSearchParams(window.location.search);
+  const catParam = params.get('cat');
+  if (catParam) activeCategory = catParam;
+
   await getProductsAsync();   // load from Supabase (falls back to defaults if offline)
   buildSidebar();
   applyFilters();
