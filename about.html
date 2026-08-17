@@ -127,7 +127,7 @@
     <li><a href="index.html#manufacturing-section">Manufacturing</a></li>
   </ul>
   <div class="nav-right">
-    <a href="contact.html" class="nav-wa-btn">Enquire Now</a>
+    <a href="contact.html" class="nav-wa-btn">Contact Us</a>
   </div>
 </nav>
 
@@ -292,8 +292,8 @@
 const cursor = document.getElementById('cursor');
 const ring = document.getElementById('cursor-ring');
 document.addEventListener('mousemove', e => {
-  cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px';
-  ring.style.left = e.clientX + 'px'; ring.style.top = e.clientY + 'px';
+  const t = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
+  cursor.style.transform = t; ring.style.transform = t;
 });
 function openMobMenu(){
   document.getElementById('mobPanel').classList.add('open');

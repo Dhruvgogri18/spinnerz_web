@@ -18,7 +18,7 @@ body{font-family:var(--font-body);background:var(--paper);color:var(--ink);overf
 
 /* ── CURSOR ── */
 #cursor{position:fixed;width:10px;height:10px;background:var(--red);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);transition:width .25s,height .25s;}
-#cursor-ring{position:fixed;width:36px;height:36px;border:1.5px solid var(--ink);border-radius:50%;pointer-events:none;z-index:99998;transform:translate(-50%,-50%);transition:transform .35s cubic-bezier(.25,.46,.45,.94),width .3s,height .3s,opacity .3s;}
+#cursor-ring{position:fixed;width:36px;height:36px;border:1.5px solid var(--ink);border-radius:50%;pointer-events:none;z-index:99998;transform:translate(-50%,-50%);transition:width .3s,height .3s,opacity .3s;}
 body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0;}
 
 /* ── PAGE LOADER ── */

@@ -26,6 +26,29 @@
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/store.css">
   <style>
+    /* ── Manufacturing journey (pinned scroll sequence) ──
+       Default = plain stacked layout, fully visible (safe if GSAP fails to load).
+       .gsap-ready (added by JS only after GSAP initializes) = pinned/crossfade mode. */
+    .mfg-journey-pin { position: relative; }
+    .mfg-stage { position: relative; height: 70vh; min-height: 420px; opacity: 1; margin-bottom: 4px; }
+    .mfg-journey.gsap-ready { height: 400vh; }
+    .mfg-journey.gsap-ready .mfg-journey-pin { height: 100vh; overflow: hidden; }
+    .mfg-journey.gsap-ready .mfg-stage { position: absolute; inset: 0; height: auto; opacity: 0; margin-bottom: 0; }
+    .mfg-journey.gsap-ready .mfg-stage:first-child { opacity: 1; }
+    .mfg-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .mfg-stage-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,10,10,.82) 0%, rgba(10,10,10,.25) 45%, rgba(10,10,10,.05) 70%); }
+    .mfg-stage-copy { position: absolute; left: 6%; bottom: 90px; max-width: 520px; color: #fff; }
+    .mfg-stage-label { font-family: var(--font-mono, monospace); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 10px; }
+    .mfg-stage-copy h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(28px, 3.2vw, 44px); margin: 0 0 12px; line-height: 1.15; }
+    .mfg-stage-copy p { font-size: 14px; line-height: 1.7; color: rgba(255,255,255,.78); }
+    .mfg-journey-progress { display: none; position: absolute; left: 6%; bottom: 40px; gap: 8px; z-index: 5; }
+    .mfg-journey.gsap-ready .mfg-journey-progress { display: flex; }
+    .mfg-journey-progress span { width: 32px; height: 2px; background: rgba(255,255,255,.28); transition: background .3s; }
+    .mfg-journey-progress span.active { background: var(--gold-light); }
+    @media (max-width: 700px) {
+      .mfg-stage-copy { left: 24px; right: 24px; bottom: 70px; max-width: none; }
+      .mfg-journey-progress { left: 24px; bottom: 28px; }
+    }
     .mfg-hero{background:var(--navy);padding:120px 8% 80px;text-align:center;}
     .mfg-hero .section-label{justify-content:center;color:rgba(255,255,255,.5);}
     .mfg-hero h1{font-family:var(--font-display);font-size:clamp(36px,5vw,64px);font-weight:400;color:#fff;line-height:1.15;margin:16px 0 20px;}
@@ -34,16 +57,6 @@
     .mfg-body{max-width:1200px;margin:0 auto;padding:80px 6%;}
 
     /* Slider */
-    .mfg-slider{position:relative;border-radius:16px;overflow:hidden;margin-bottom:72px;}
-    .mfg-slider-track{display:flex;transition:transform .5s cubic-bezier(.25,.46,.45,.94);}
-    .mfg-slide{min-width:100%;aspect-ratio:16/7;object-fit:cover;}
-    .slider-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;}
-    .slider-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.4);border:none;cursor:pointer;transition:background .2s;}
-    .slider-dot.active{background:#fff;}
-    .slider-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.4);color:#fff;border:none;width:40px;height:40px;border-radius:50%;font-size:18px;cursor:pointer;transition:background .2s;display:flex;align-items:center;justify-content:center;}
-    .slider-arrow:hover{background:rgba(0,0,0,.7);}
-    .slider-arrow.prev{left:16px;}
-    .slider-arrow.next{right:16px;}
 
     /* Intro */
     .mfg-intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-bottom:72px;}
@@ -82,7 +95,6 @@
       .mfg-intro,.mfg-steps-grid{grid-template-columns:1fr;}
       .mfg-stats{grid-template-columns:1fr 1fr;}
       .mfg-stat{border-right:none;border-bottom:1px solid rgba(255,255,255,.08);}
-      .mfg-slide{aspect-ratio:4/3;}
       .mfg-cta{padding:36px 24px;}
     }
   </style>
@@ -131,7 +143,7 @@
     <li><a href="manufacturing.html" class="active">Manufacturing</a></li>
   </ul>
   <div class="nav-right">
-    <a href="contact.html" class="nav-wa-btn">Enquire Now</a>
+    <a href="contact.html" class="nav-wa-btn">Contact Us</a>
   </div>
 </nav>
 
@@ -142,19 +154,53 @@
   <p>Advanced machinery, 40+ molds, 100+ production lines — delivering precision-crafted luggage at scale.</p>
 </div>
 
+<!-- MANUFACTURING JOURNEY — pinned scroll sequence, real facility photos -->
+<section class="mfg-journey" id="mfg-journey">
+  <div class="mfg-journey-pin">
+    <div class="mfg-stage" data-stage="1">
+      <img loading="lazy" src="assets/images/mfg-3.jpg" alt="Cutting department at the Spinnerz Globe facility">
+      <div class="mfg-stage-overlay"></div>
+      <div class="mfg-stage-copy">
+        <div class="mfg-stage-label">Stage One</div>
+        <h3>Cutting Department</h3>
+        <p>Precision cutting with advanced CNC machinery and laser technology ensuring accurate patterns and minimal material waste.</p>
+      </div>
+    </div>
+    <div class="mfg-stage" data-stage="2">
+      <img loading="lazy" src="assets/images/mfg-4.jpg" alt="Stitching department at the Spinnerz Globe facility">
+      <div class="mfg-stage-overlay"></div>
+      <div class="mfg-stage-copy">
+        <div class="mfg-stage-label">Stage Two</div>
+        <h3>Stitching Department</h3>
+        <p>Expert craftsmanship from skilled artisans using industrial-grade sewing equipment, delivering durable seams and impeccable finishing.</p>
+      </div>
+    </div>
+    <div class="mfg-stage" data-stage="3">
+      <img loading="lazy" src="assets/images/mfg-2.jpg" alt="Assembly and hardware fitting at the Spinnerz Globe facility">
+      <div class="mfg-stage-overlay"></div>
+      <div class="mfg-stage-copy">
+        <div class="mfg-stage-label">Stage Three</div>
+        <h3>Assembly &amp; Hardware</h3>
+        <p>Precision assembly of wheels, handles, locks and zippers with strict tolerances to ensure smooth operation and long product life.</p>
+      </div>
+    </div>
+    <div class="mfg-stage" data-stage="4">
+      <img loading="lazy" src="assets/images/mfg-1.jpg" alt="Finished inventory ready for dispatch at the Spinnerz Globe facility">
+      <div class="mfg-stage-overlay"></div>
+      <div class="mfg-stage-copy">
+        <div class="mfg-stage-label">Stage Four</div>
+        <h3>Quality Control</h3>
+        <p>Rigorous multi-point inspection ensuring every bag meets international quality standards before packaging and dispatch.</p>
+      </div>
+    </div>
+    <div class="mfg-journey-progress">
+      <span class="active"></span><span></span><span></span><span></span>
+    </div>
+  </div>
+</section>
+
 <div class="mfg-body">
 
-  <!-- SLIDER -->
-  <div class="mfg-slider">
-    <div class="mfg-slider-track" id="sliderTrack">
-      <img loading="lazy" class="mfg-slide" src="assets/images/mfg-3.jpg" alt="Assembly floor">
-      <img loading="lazy" class="mfg-slide" src="assets/images/mfg-4.jpg" alt="Cutting section">
-      <img loading="lazy" class="mfg-slide" src="assets/images/mfg-1.jpg" alt="Stitching">
-    </div>
-    <button class="slider-arrow prev" onclick="slideBy(-1)">‹</button>
-    <button class="slider-arrow next" onclick="slideBy(1)">›</button>
-    <div class="slider-dots" id="sliderDots"></div>
-  </div>
 
   <!-- INTRO -->
   <div class="mfg-intro">
@@ -179,49 +225,6 @@
     <div class="mfg-stat"><div class="n">&lt;10</div><div class="l">Days Prototype</div></div>
   </div>
 
-  <!-- PHOTO GRID -->
-  <div class="mfg-photo-grid">
-    <img loading="lazy" src="assets/images/mfg-1.jpg" alt="Stitching floor">
-    <img loading="lazy" src="assets/images/mfg-2.jpg" alt="Warehouse">
-    <img loading="lazy" src="assets/images/mfg-3.jpg" alt="Assembly">
-    <img loading="lazy" src="assets/images/mfg-4.jpg" alt="Cutting section">
-  </div>
-
-  <!-- PROCESS -->
-  <div class="mfg-process">
-    <h2>Our Manufacturing Process</h2>
-    <div class="mfg-steps-grid">
-      <div class="mfg-step-card">
-        <div class="mfg-step-num">01</div>
-        <div>
-          <h4>Cutting Department</h4>
-          <p>Precision cutting with advanced CNC machinery and laser technology ensuring accurate patterns and minimal material waste.</p>
-        </div>
-      </div>
-      <div class="mfg-step-card">
-        <div class="mfg-step-num">02</div>
-        <div>
-          <h4>Stitching Department</h4>
-          <p>Expert craftsmanship from skilled artisans using industrial-grade sewing equipment, delivering durable seams and impeccable finishing.</p>
-        </div>
-      </div>
-      <div class="mfg-step-card">
-        <div class="mfg-step-num">03</div>
-        <div>
-          <h4>Assembly & Hardware</h4>
-          <p>Precision assembly of wheels, handles, locks and zippers with strict tolerances to ensure smooth operation and long product life.</p>
-        </div>
-      </div>
-      <div class="mfg-step-card">
-        <div class="mfg-step-num">04</div>
-        <div>
-          <h4>Quality Control</h4>
-          <p>Rigorous multi-point inspection ensuring every bag meets international quality standards before packaging and dispatch.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- CTA -->
   <div class="mfg-cta">
     <h2>Ready to Place a Bulk Order?</h2>
@@ -232,21 +235,6 @@
 </div>
 
 <script>
-// Slider
-let current = 0;
-const total = document.querySelectorAll('.mfg-slide').length;
-const track = document.getElementById('sliderTrack');
-const dotsEl = document.getElementById('sliderDots');
-for(let i=0;i<total;i++){
-  const d = document.createElement('button');
-  d.className = 'slider-dot' + (i===0?' active':'');
-  d.onclick = () => goTo(i);
-  dotsEl.appendChild(d);
-}
-function goTo(n){ current=n; track.style.transform=`translateX(-${n*100}%)`; document.querySelectorAll('.slider-dot').forEach((d,i)=>d.classList.toggle('active',i===n)); }
-function slideBy(dir){ goTo((current+dir+total)%total); }
-setInterval(()=>slideBy(1), 4000);
-
 // Mob menu
 function openMobMenu(){ document.getElementById('mobPanel').classList.add('open'); document.getElementById('mobOverlay').classList.add('open'); document.body.style.overflow='hidden'; }
 function closeMobMenu(){ document.getElementById('mobPanel').classList.remove('open'); document.getElementById('mobOverlay').classList.remove('open'); document.body.style.overflow=''; }
@@ -254,7 +242,7 @@ function closeMobMenu(){ document.getElementById('mobPanel').classList.remove('o
 // Cursor
 const cursorDot = document.getElementById('cursor');
 const cursorRing = document.getElementById('cursor-ring');
-document.addEventListener('mousemove', e => { cursorDot.style.left=e.clientX+'px'; cursorDot.style.top=e.clientY+'px'; cursorRing.style.left=e.clientX+'px'; cursorRing.style.top=e.clientY+'px'; });
+document.addEventListener('mousemove', e => { const t=`translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`; cursorDot.style.transform=t; cursorRing.style.transform=t; });
 document.querySelectorAll('button,a').forEach(el => {
   el.addEventListener('mouseenter',()=>{ cursorRing.style.width='52px'; cursorRing.style.height='52px'; cursorRing.style.opacity='.5'; });
   el.addEventListener('mouseleave',()=>{ cursorRing.style.width='36px'; cursorRing.style.height='36px'; cursorRing.style.opacity='1'; });
@@ -326,6 +314,43 @@ document.querySelectorAll('.reveal,.mfg-step-card,.mfg-stat,.mfg-photo-grid img'
     </div>
   </div>
 </footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script>
+  if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+    gsap.registerPlugin(ScrollTrigger);
+    const mfgJourney = document.getElementById('mfg-journey');
+    const mfgStages = gsap.utils.toArray('.mfg-stage');
+    if (mfgJourney && mfgStages.length) {
+      mfgJourney.classList.add('gsap-ready');
+      const progressDots = gsap.utils.toArray('.mfg-journey-progress span');
+      const mfgTl = gsap.timeline({
+        scrollTrigger: {
+          trigger: '#mfg-journey', start: 'top top', end: 'bottom bottom', scrub: 1,
+          pin: '.mfg-journey-pin',
+          onUpdate: self => {
+            const idx = Math.min(mfgStages.length - 1, Math.floor(self.progress * mfgStages.length));
+            progressDots.forEach((d, i) => d.classList.toggle('active', i === idx));
+          }
+        }
+      });
+      mfgStages.forEach((stage, i) => {
+        if (i > 0) {
+          const prevCopy = mfgStages[i - 1].querySelector('.mfg-stage-copy');
+          const nextCopy = stage.querySelector('.mfg-stage-copy');
+          mfgTl
+            .to(mfgStages[i - 1], { opacity: 0, scale: 1.05, duration: 1, ease: 'none' }, i - 1)
+            .fromTo(stage, { opacity: 0, scale: 1.02 }, { opacity: 1, scale: 1, duration: 1, ease: 'none' }, i - 1)
+            .to(prevCopy, { opacity: 0, duration: 0.25, ease: 'none' }, i - 1)
+            .fromTo(nextCopy, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: 'none' }, i - 0.75);
+        }
+      });
+    }
+    window.addEventListener('load', () => ScrollTrigger.refresh());
+  } else {
+    console.warn('GSAP/ScrollTrigger failed to load — journey displays as plain static content instead.');
+  }
+  </script>
   <script src="assets/js/enhance.js"></script>
 </body>
 </html>

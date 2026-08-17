@@ -233,10 +233,9 @@ const cursorDot  = document.getElementById('cursor');
 const cursorRing = document.getElementById('cursor-ring');
 if (cursorDot && cursorRing) {
   document.addEventListener('mousemove', e => {
-    cursorDot.style.left  = e.clientX + 'px';
-    cursorDot.style.top   = e.clientY + 'px';
-    cursorRing.style.left = e.clientX + 'px';
-    cursorRing.style.top  = e.clientY + 'px';
+    const t = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
+    cursorDot.style.transform  = t;
+    cursorRing.style.transform = t;
   });
   document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('button, a, .cat, .prod-card, .program-card').forEach(el => {
