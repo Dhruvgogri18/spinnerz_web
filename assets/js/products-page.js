@@ -109,6 +109,16 @@ function applyFilters() {
   renderProducts(filtered);
 }
 
+// ── SLUG (must match the static page filenames under /products/) ──
+function slugify(name) {
+  return name.toLowerCase()
+    .replace(/—|–/g, '-')
+    .replace(/['"]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
 // ── RENDER ───────────────────────────────────────────────────
 function renderProducts(products) {
   const grid = document.getElementById('productsGrid');
@@ -144,19 +154,22 @@ function renderProducts(products) {
       ? `<div style="font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:${p.stock === 'Low Stock' ? '#d97706' : '#dc2626'};margin-bottom:4px;">${p.stock}</div>`
       : '';
 
+    const slug = slugify(p.name);
+    const detailUrl = `products/${slug}.html`;
+
     return `
       <div class="prod-card" onclick="openProduct(${p.id})">
         <div class="prod-img-wrap">
           ${imgHtml}
           ${p.badge ? `<div class="prod-badge badge-${p.badge}">${p.badge}</div>` : ''}
           <div class="prod-overlay">
-            <button class="prod-overlay-btn primary" onclick="event.stopPropagation();openProduct(${p.id})">View Details</button>
+            <a class="prod-overlay-btn primary" href="${detailUrl}" onclick="event.stopPropagation();event.preventDefault();openProduct(${p.id})">View Details</a>
             <button class="prod-overlay-btn" onclick="event.stopPropagation();window.open('https://wa.me/919892211065','_blank')">WhatsApp</button>
           </div>
         </div>
         <div class="prod-info">
           <div class="prod-cat-label">${p.category}</div>
-          <div class="prod-name">${p.name}</div>
+          <a class="prod-name" href="${detailUrl}" style="text-decoration:none;color:inherit;display:block;" onclick="event.stopPropagation();event.preventDefault();openProduct(${p.id})">${p.name}</a>
           ${swatches ? `<div class="prod-colors-row">${swatches}</div>` : ''}
           ${priceHtml}
           ${stockTag}
