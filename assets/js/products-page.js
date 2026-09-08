@@ -195,6 +195,7 @@ function openProduct(id) {
 
   if (mainImg) {
     mainImgEl.src = mainImg; mainImgEl.style.display = 'block';
+    mainImgEl.alt = `${p.name} — ${p.category}`;
     if (emojiEl) emojiEl.style.display = 'none';
   } else {
     mainImgEl.style.display = 'none';
@@ -204,8 +205,9 @@ function openProduct(id) {
   // Thumbnails
   const thumbsEl = document.getElementById('modalThumbs');
   if (thumbsEl && p.images && p.images.length > 1) {
+    const thumbLabels = ['front view','angle view','side view','hardware detail','interior view'];
     thumbsEl.innerHTML = p.images.map((img, i) =>
-      `<img loading="lazy" src="${img}" alt="" class="modal-thumb ${i === 0 ? 'active' : ''}" onclick="switchImg('${img}', this)">`
+      `<img loading="lazy" src="${img}" alt="${p.name} — ${thumbLabels[i] || 'view ' + (i+1)}" class="modal-thumb ${i === 0 ? 'active' : ''}" onclick="switchImg('${img}', this)">`
     ).join('');
   } else if (thumbsEl) {
     thumbsEl.innerHTML = '';
@@ -264,7 +266,9 @@ function openProduct(id) {
 }
 
 function switchImg(src, el) {
-  document.getElementById('modalMainImg').src = src;
+  const mainImgEl = document.getElementById('modalMainImg');
+  mainImgEl.src = src;
+  if (el && el.alt) mainImgEl.alt = el.alt;
   document.querySelectorAll('.modal-thumb').forEach(t => t.classList.remove('active'));
   if (el) el.classList.add('active');
 }
