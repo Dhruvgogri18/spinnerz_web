@@ -121,7 +121,6 @@
     <li><a href="about.html" onclick="closeMobMenu()">About Us</a></li>
     <li><a href="products.html" onclick="closeMobMenu()">Products</a></li>
     <li><a href="manufacturing.html" onclick="closeMobMenu()">Manufacturing</a></li>
-    <li><a href="contact.html#faq" onclick="closeMobMenu()">FAQ</a></li>
     <li><a href="index.html#contact-section" onclick="closeMobMenu()">Contact</a></li>
   </ul>
   <div class="mob-panel-foot">
@@ -142,7 +141,6 @@
     <li><a href="about.html">About Us</a></li>
     <li><a href="products.html">Products</a></li>
     <li><a href="manufacturing.html" class="active">Manufacturing</a></li>
-    <li><a href="contact.html#faq">FAQ</a></li>
   </ul>
   <div class="nav-right">
     <a href="contact.html" class="nav-wa-btn">Contact Us</a>
@@ -284,25 +282,24 @@ document.querySelectorAll('.reveal,.mfg-step-card,.mfg-stat,.mfg-photo-grid img'
     <div>
       <div class="footer-h">Products</div>
       <ul class="footer-ul">
-        <li><a href="hard-luggage.html">Hard Luggage</a></li>
-        <li><a href="soft-luggage.html">Soft Luggage</a></li>
-        <li><a href="cabin-luggage.html">Cabin Luggage</a></li>
-        <li><a href="backpacks.html">Laptop Backpacks</a></li>
+        <li><a href="products.html?cat=Hard+Luggage">Hard Luggage</a></li>
+        <li><a href="products.html?cat=Soft+Luggage">Soft Luggage</a></li>
+        <li><a href="products.html">Trolley Bags</a></li>
+        <li><a href="products.html?cat=Backpacks">Laptop Backpacks</a></li>
         <li><a href="products.html">Office Sling Bags</a></li>
-        <li><a href="vanity-cases.html">Vanity Cases</a></li>
+        <li><a href="products.html?cat=Vanity+Cases">Vanity Cases</a></li>
         <li><a href="products.html">Gym &amp; Lifestyle</a></li>
       </ul>
     </div>
     <div>
       <div class="footer-h">Corporate Gifting</div>
       <ul class="footer-ul">
-        <li><a href="#">Employee Recognition</a></li>
-        <li><a href="#">Dealer Incentives</a></li>
-        <li><a href="#">Client Appreciation</a></li>
-        <li><a href="#">Onboarding Kits</a></li>
-        <li><a href="#">Conference Merch</a></li>
-        <li><a href="#">OEM / B2B</a></li>
-        <li><a href="admin/index.html">Admin ↗</a></li>
+        <li><a href="index.html#gifting-section">Employee Recognition</a></li>
+        <li><a href="index.html#gifting-section">Dealer Incentives</a></li>
+        <li><a href="index.html#gifting-section">Client Appreciation</a></li>
+        <li><a href="index.html#gifting-section">Onboarding Kits</a></li>
+        <li><a href="index.html#gifting-section">Conference Merch</a></li>
+        <li><a href="index.html#gifting-section">OEM / B2B</a></li>
       </ul>
     </div>
   </div>
@@ -316,43 +313,6 @@ document.querySelectorAll('.reveal,.mfg-step-card,.mfg-stat,.mfg-photo-grid img'
     </div>
   </div>
 </footer>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script>
-  if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-    gsap.registerPlugin(ScrollTrigger);
-    const mfgJourney = document.getElementById('mfg-journey');
-    const mfgStages = gsap.utils.toArray('.mfg-stage');
-    if (mfgJourney && mfgStages.length) {
-      mfgJourney.classList.add('gsap-ready');
-      const progressDots = gsap.utils.toArray('.mfg-journey-progress span');
-      const mfgTl = gsap.timeline({
-        scrollTrigger: {
-          trigger: '#mfg-journey', start: 'top top', end: 'bottom bottom', scrub: 1,
-          pin: '.mfg-journey-pin',
-          onUpdate: self => {
-            const idx = Math.min(mfgStages.length - 1, Math.floor(self.progress * mfgStages.length));
-            progressDots.forEach((d, i) => d.classList.toggle('active', i === idx));
-          }
-        }
-      });
-      mfgStages.forEach((stage, i) => {
-        if (i > 0) {
-          const prevCopy = mfgStages[i - 1].querySelector('.mfg-stage-copy');
-          const nextCopy = stage.querySelector('.mfg-stage-copy');
-          mfgTl
-            .to(mfgStages[i - 1], { opacity: 0, scale: 1.05, duration: 1, ease: 'none' }, i - 1)
-            .fromTo(stage, { opacity: 0, scale: 1.02 }, { opacity: 1, scale: 1, duration: 1, ease: 'none' }, i - 1)
-            .to(prevCopy, { opacity: 0, duration: 0.25, ease: 'none' }, i - 1)
-            .fromTo(nextCopy, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: 'none' }, i - 0.75);
-        }
-      });
-    }
-    window.addEventListener('load', () => ScrollTrigger.refresh());
-  } else {
-    console.warn('GSAP/ScrollTrigger failed to load — journey displays as plain static content instead.');
-  }
-  </script>
   <script src="assets/js/enhance.js"></script>
 </body>
 </html>
