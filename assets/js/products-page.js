@@ -164,7 +164,6 @@ function renderProducts(products) {
           ${p.badge ? `<div class="prod-badge badge-${p.badge}">${p.badge}</div>` : ''}
           <div class="prod-overlay">
             <a class="prod-overlay-btn primary" href="${detailUrl}" onclick="event.stopPropagation();event.preventDefault();openProduct(${p.id})">View Details</a>
-            <button class="prod-overlay-btn" onclick="event.stopPropagation();window.open('https://wa.me/919892211065','_blank')">WhatsApp</button>
           </div>
         </div>
         <div class="prod-info">
@@ -175,7 +174,6 @@ function renderProducts(products) {
           ${stockTag}
           <div class="prod-moq">${p.moq || 'MOQ: 500 pcs'}</div>
           ${(()=>{const sz=Array.isArray(p.sizes)?p.sizes:(p.sizes?p.sizes.split(',').map(s=>s.trim()).filter(Boolean):[]);return sz.length?'<div class="prod-sizes">'+sz.map(s=>'<span class="prod-size-tag">'+s+'</span>').join('')+'</div>':''})()}
-          <a class="prod-enquire" href="https://wa.me/919892211065" target="_blank" onclick="event.stopPropagation()">Get Bulk Quote →</a>
         </div>
       </div>
     `;

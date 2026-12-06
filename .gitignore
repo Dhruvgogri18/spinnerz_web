@@ -1,0 +1,5 @@
+# Claude Code local configuration and skill artifacts
+.claude/
+
+# Local search audit outputs and snapshots
+search-work/

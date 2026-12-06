@@ -27,8 +27,12 @@
   <link rel="stylesheet" href="assets/css/store.css">
 
   <!-- EmailJS -->
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script>emailjs.init('fuoResy-qnQHr-KzV');</script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.emailjs) emailjs.init('fuoResy-qnQHr-KzV');
+    });
+  </script>
 
   <style>
     .contact-page-hero {
@@ -227,7 +231,6 @@
     <li><a href="products.html" onclick="closeMobMenu()">Products</a></li>
     <li><a href="manufacturing.html" onclick="closeMobMenu()">Manufacturing</a></li>
     <li><a href="contact.html#faq" onclick="closeMobMenu()">FAQ</a></li>
-    <li><a href="contact.html#faq">FAQ</a></li>
   </ul>
   <div class="mob-panel-foot">
     <a href="https://wa.me/919892211065" target="_blank" class="mob-wa-btn"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:6px;fill:currentColor;" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp Us</a>
@@ -361,48 +364,28 @@
 <section class="faq-section" id="faq">
   <div class="faq-header">
     <div class="contact-label-tag" style="justify-content:center;">FREQUENTLY ASKED QUESTIONS</div>
-    <h2>Bulk &amp; Corporate Order FAQs</h2>
-    <p>The questions we get asked most often by corporate buyers, procurement teams and resellers before placing a bulk order.</p>
+    <h2>Start Your Enquiry</h2>
+    <p>What to share when you are planning a bulk, corporate gifting or OEM order.</p>
   </div>
 
   <details class="faq-item" open>
-    <summary>What is the minimum order quantity (MOQ)?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Minimum order quantity is 500 pieces per style across our hard luggage, soft luggage, vanity case, cabin luggage and backpack ranges. You can mix sizes and colourways within that MOQ — get in touch with your requirement and we'll confirm a quote.</div>
+    <summary>How do I request a quotation?<span class="faq-plus">+</span></summary>
+    <div class="faq-answer">Use the enquiry form on this page or contact Spinnerz on WhatsApp with your product and order details.</div>
   </details>
 
   <details class="faq-item">
-    <summary>Can we get our company logo printed or branded on the products?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Yes. Every product in our catalogue can be custom-branded with your company logo above the minimum order quantity — this is commonly used for corporate gifting, employee onboarding kits and dealer incentive programs. Share your logo and preferred placement when you enquire and we'll confirm branding options for your chosen product.</div>
+    <summary>What information should I include in my enquiry?<span class="faq-plus">+</span></summary>
+    <div class="faq-answer">Share the product type, estimated quantity, branding requirements, packaging requirements and delivery location. Our team will then discuss suitable options and confirm the quotation details.</div>
   </details>
 
   <details class="faq-item">
-    <summary>How long does it take to get a sample before placing a bulk order?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">We deliver prototypes and samples in under 10 days, so you can review fit, finish and branding before committing to a full production run.</div>
+    <summary>Which products can I enquire about?<span class="faq-plus">+</span></summary>
+    <div class="faq-answer">Enquiries can cover hard luggage, soft luggage, trolley bags, cabin luggage, duffle bags, laptop backpacks and vanity cases.</div>
   </details>
 
   <details class="faq-item">
-    <summary>What's the lead time for a bulk order once it's confirmed?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Production lead time depends on order size, product mix and customisation. Share your quantity and target delivery date when you enquire and our team will confirm a production and delivery schedule for your specific order.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary>Do you ship internationally, and which countries do you serve?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Yes — we currently serve corporate clients across 25+ states worldwide. Share your delivery location when you enquire and we'll confirm shipping options and timelines for your order.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary>What are your payment terms for bulk or export orders?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Payment terms are confirmed per order based on quantity, customisation and shipping destination. Our team will share full payment terms as part of your formal quote.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary>Is there a warranty or quality guarantee on the products?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Every order goes through our in-house quality control process before dispatch. For warranty terms specific to your order and product, please raise this with our team when you enquire.</div>
-  </details>
-
-  <details class="faq-item">
-    <summary>Do you offer OEM or white-label manufacturing?<span class="faq-plus">+</span></summary>
-    <div class="faq-answer">Yes — OEM and white-label manufacturing is one of our core offerings, alongside branded corporate gifting orders. Share your product specs and branding requirements when you enquire to discuss an OEM partnership.</div>
+    <summary>Can I enquire about OEM and corporate gifting programmes?<span class="faq-plus">+</span></summary>
+    <div class="faq-answer">Yes. Spinnerz accepts OEM, white-label, corporate gifting, bulk-order and export enquiries.</div>
   </details>
 
   <div class="faq-footer-note">Still have a question? <a href="https://wa.me/919892211065" target="_blank">WhatsApp us directly</a> or use the enquiry form above.</div>
@@ -416,43 +399,23 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the minimum order quantity (MOQ)?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Minimum order quantity is 500 pieces per style across our hard luggage, soft luggage, vanity case, cabin luggage and backpack ranges. You can mix sizes and colourways within that MOQ — get in touch with your requirement and we'll confirm a quote." }
+      "name": "How do I request a quotation?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Use the enquiry form on this page or contact Spinnerz on WhatsApp with your product and order details." }
     },
     {
       "@type": "Question",
-      "name": "Can we get our company logo printed or branded on the products?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every product in our catalogue can be custom-branded with your company logo above the minimum order quantity — this is commonly used for corporate gifting, employee onboarding kits and dealer incentive programs. Share your logo and preferred placement when you enquire and we'll confirm branding options for your chosen product." }
+      "name": "What information should I include in my enquiry?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Share the product type, estimated quantity, branding requirements, packaging requirements and delivery location. Our team will then discuss suitable options and confirm the quotation details." }
     },
     {
       "@type": "Question",
-      "name": "How long does it take to get a sample before placing a bulk order?",
-      "acceptedAnswer": { "@type": "Answer", "text": "We deliver prototypes and samples in under 10 days, so you can review fit, finish and branding before committing to a full production run." }
+      "name": "Which products can I enquire about?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Enquiries can cover hard luggage, soft luggage, trolley bags, cabin luggage, duffle bags, laptop backpacks and vanity cases." }
     },
     {
       "@type": "Question",
-      "name": "What's the lead time for a bulk order once it's confirmed?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Production lead time depends on order size, product mix and customisation. Share your quantity and target delivery date when you enquire and our team will confirm a production and delivery schedule for your specific order." }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you ship internationally, and which countries do you serve?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes, we currently serve corporate clients across 25+ states worldwide. Share your delivery location when you enquire and we will confirm shipping options and timelines for your order." }
-    },
-    {
-      "@type": "Question",
-      "name": "What are your payment terms for bulk or export orders?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Payment terms are confirmed per order based on quantity, customisation and shipping destination. Our team will share full payment terms as part of your formal quote." }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a warranty or quality guarantee on the products?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Every order goes through our in-house quality control process before dispatch. For warranty terms specific to your order and product, please raise this with our team when you enquire." }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you offer OEM or white-label manufacturing?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes, OEM and white-label manufacturing is one of our core offerings, alongside branded corporate gifting orders. Share your product specs and branding requirements when you enquire to discuss an OEM partnership." }
+      "name": "Can I enquire about OEM and corporate gifting programmes?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Spinnerz accepts OEM, white-label, corporate gifting, bulk-order and export enquiries." }
     }
   ]
 }
@@ -485,25 +448,24 @@
     <div>
       <div class="footer-h">Products</div>
       <ul class="footer-ul">
-        <li><a href="hard-luggage.html">Hard Luggage</a></li>
-        <li><a href="soft-luggage.html">Soft Luggage</a></li>
-        <li><a href="cabin-luggage.html">Cabin Luggage</a></li>
-        <li><a href="backpacks.html">Laptop Backpacks</a></li>
+        <li><a href="products.html?cat=Hard+Luggage">Hard Luggage</a></li>
+        <li><a href="products.html?cat=Soft+Luggage">Soft Luggage</a></li>
+        <li><a href="products.html">Trolley Bags</a></li>
+        <li><a href="products.html?cat=Backpacks">Laptop Backpacks</a></li>
         <li><a href="products.html">Office Sling Bags</a></li>
-        <li><a href="vanity-cases.html">Vanity Cases</a></li>
+        <li><a href="products.html?cat=Vanity+Cases">Vanity Cases</a></li>
         <li><a href="products.html">Gym &amp; Lifestyle</a></li>
       </ul>
     </div>
     <div>
       <div class="footer-h">Corporate Gifting</div>
       <ul class="footer-ul">
-        <li><a href="#">Employee Recognition</a></li>
-        <li><a href="#">Dealer Incentives</a></li>
-        <li><a href="#">Client Appreciation</a></li>
-        <li><a href="#">Onboarding Kits</a></li>
-        <li><a href="#">Conference Merch</a></li>
-        <li><a href="#">OEM / B2B</a></li>
-        <li><a href="admin/index.html">Admin ↗</a></li>
+        <li><a href="index.html#gifting-section">Employee Recognition</a></li>
+        <li><a href="index.html#gifting-section">Dealer Incentives</a></li>
+        <li><a href="index.html#gifting-section">Client Appreciation</a></li>
+        <li><a href="index.html#gifting-section">Onboarding Kits</a></li>
+        <li><a href="index.html#gifting-section">Conference Merch</a></li>
+        <li><a href="oem-private-label-luggage-manufacturing.html">OEM / B2B</a></li>
       </ul>
     </div>
   </div>

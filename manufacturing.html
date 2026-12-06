@@ -225,12 +225,15 @@
     <div class="mfg-stat"><div class="n">&lt;10</div><div class="l">Days Prototype</div></div>
   </div>
 
-  <!-- CTA -->
+  <!-- CTA
   <div class="mfg-cta">
     <h2>Ready to Place a Bulk Order?</h2>
     <p>We cater to corporate clients with tailored OEM and white-label manufacturing solutions. Minimum order quantities apply.</p>
-    <a href="https://wa.me/919892211065" target="_blank" class="btn-red">WhatsApp Us Today →</a>
-  </div>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+      <a href="https://wa.me/919892211065" target="_blank" class="btn-red">WhatsApp Us Today →</a>
+      <a href="corporate-gifting-bulk-programs.html" class="btn-ghost">Corporate Gifting →</a>
+    </div>
+  </div> -->
 
 </div>
 
@@ -255,6 +258,33 @@ window.addEventListener('scroll',()=>{ document.getElementById('mainNav').classL
 const ro = new IntersectionObserver(entries=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } }); },{threshold:0.1});
 document.querySelectorAll('.reveal,.mfg-step-card,.mfg-stat,.mfg-photo-grid img').forEach(el=>{ el.classList.add('reveal'); ro.observe(el); });
 </script>
+
+<!-- OEM FAQ -->
+<section class="page-faq" aria-labelledby="manufacturing-faq-title">
+  <div class="page-faq-heading">
+    <span class="section-label">OEM FAQ</span>
+    <h2 id="manufacturing-faq-title">Questions About <em>OEM Manufacturing</em></h2>
+    <p>Clear information for luggage brands and corporate buyers planning a custom production enquiry.</p>
+  </div>
+  <div class="page-faq-list">
+    <details class="page-faq-item">
+      <summary>Do you offer OEM and white-label manufacturing?<span>+</span></summary>
+      <div class="page-faq-answer">Yes. Spinnerz Globe offers OEM and white-label manufacturing for hard luggage, soft luggage, trolley bags, duffle bags, laptop backpacks and vanity cases.</div>
+    </details>
+    <details class="page-faq-item">
+      <summary>Do you offer custom branding?<span>+</span></summary>
+      <div class="page-faq-answer">Yes. Branding options include logo embossing, custom embroidery and personalised colours, subject to the product and order requirements.</div>
+    </details>
+    <details class="page-faq-item">
+      <summary>What is the minimum order quantity?<span>+</span></summary>
+      <div class="page-faq-answer">Minimum order quantities apply. The applicable quantity depends on the product and the requirements, so share your product and estimated quantity with the enquiry team for confirmation.</div>
+    </details>
+    <details class="page-faq-item">
+      <summary>What information should I share for an OEM enquiry?<span>+</span></summary>
+      <div class="page-faq-answer">Share the product type, estimated quantity, preferred colours or materials, branding requirements, packaging requirements and delivery location. Our team can then discuss the suitable product and confirm the production details and quotation.</div>
+    </details>
+  </div>
+</section>
 
 <footer>
   <div class="footer-grid">
@@ -299,7 +329,7 @@ document.querySelectorAll('.reveal,.mfg-step-card,.mfg-stat,.mfg-photo-grid img'
         <li><a href="index.html#gifting-section">Client Appreciation</a></li>
         <li><a href="index.html#gifting-section">Onboarding Kits</a></li>
         <li><a href="index.html#gifting-section">Conference Merch</a></li>
-        <li><a href="index.html#gifting-section">OEM / B2B</a></li>
+        <li><a href="oem-private-label-luggage-manufacturing.html">OEM / B2B</a></li>
       </ul>
     </div>
   </div>
@@ -314,5 +344,6 @@ document.querySelectorAll('.reveal,.mfg-step-card,.mfg-stat,.mfg-photo-grid img'
   </div>
 </footer>
   <script src="assets/js/enhance.js"></script>
+
 </body>
 </html>
