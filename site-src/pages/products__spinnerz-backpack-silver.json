@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-backpack-silver.html",
+  "output": "products/spinnerz-backpack-silver.html",
+  "title": "Spinnerz Backpack — Silver — Backpacks | Spinnerz Globe",
+  "description": "Spinnerz Backpack — Silver: Built for daily commuting rather than travel, this ergonomic backpack pairs a padded. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-backpack-silver.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/bp-silver-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-backpack-silver.body.html",
+  "headFile": "products__spinnerz-backpack-silver.head.html",
+  "tailFile": "products__spinnerz-backpack-silver.tail.html"
+}

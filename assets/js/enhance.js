@@ -43,3 +43,11 @@
     if (e.persisted) document.documentElement.style.opacity = '1';
   });
 })();
+
+// Shared page-loader fallback for pages without store.js.
+window.addEventListener('load', function () {
+  window.setTimeout(function () {
+    var loader = document.getElementById('page-load');
+    if (loader) loader.classList.add('gone');
+  }, 1100);
+});

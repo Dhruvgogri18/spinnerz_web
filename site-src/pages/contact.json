@@ -1,0 +1,13 @@
+{
+  "source": "contact.html",
+  "output": "contact.html",
+  "title": "Contact Us — Spinnerz Globe",
+  "description": "Get in touch with Spinnerz Globe for bulk orders, corporate gifting programs, and export enquiries. Reach our team via WhatsApp, email, or the enquiry form.",
+  "canonical": "https://spinnerz.co.in/contact.html",
+  "ogType": "website",
+  "image": "https://spinnerz.co.in/assets/images/hero-bags.jpg",
+  "root": "",
+  "bodyFile": "contact.body.html",
+  "headFile": "contact.head.html",
+  "tailFile": "contact.tail.html"
+}

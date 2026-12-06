@@ -1,0 +1,13 @@
+{
+  "source": "oem-private-label-luggage-manufacturing.html",
+  "output": "oem-private-label-luggage-manufacturing.html",
+  "title": "OEM &amp; Private-Label Luggage Manufacturing | Spinnerz Globe",
+  "description": "Spinnerz Globe offers OEM and white-label luggage manufacturing for travel brands, corporate buyers and bulk programmes, with custom branding and production support.",
+  "canonical": "https://spinnerz.co.in/oem-private-label-luggage-manufacturing.html",
+  "ogType": "website",
+  "image": "assets/images/hero-bags.jpg",
+  "root": "",
+  "bodyFile": "oem-private-label-luggage-manufacturing.body.html",
+  "headFile": "oem-private-label-luggage-manufacturing.head.html",
+  "tailFile": "oem-private-label-luggage-manufacturing.tail.html"
+}

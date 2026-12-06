@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-cabin-luggage-ice-grey.html",
+  "output": "products/spinnerz-cabin-luggage-ice-grey.html",
+  "title": "Spinnerz Cabin Luggage — Ice Grey | Spinnerz Globe",
+  "description": "Spinnerz Cabin Luggage — Ice Grey: Sized to fit within major airlines’ cabin-baggage allowances, this lightweight. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-cabin-luggage-ice-grey.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/cl-ice_grey-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-cabin-luggage-ice-grey.body.html",
+  "headFile": "products__spinnerz-cabin-luggage-ice-grey.head.html",
+  "tailFile": "products__spinnerz-cabin-luggage-ice-grey.tail.html"
+}

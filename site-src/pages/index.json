@@ -1,0 +1,13 @@
+{
+  "source": "index.html",
+  "output": "index.html",
+  "title": "Spinnerz Globe — Premium Corporate Bags & Luggage Manufacturer",
+  "description": "Spinnerz Globe Pvt. Ltd. is a trusted manufacturer and exporter of premium bags and luggage, serving 500+ corporate clients across 28+ countries with hard luggage, soft luggage, backpacks, vanity cases and more.",
+  "canonical": "https://spinnerz.co.in/",
+  "ogType": "website",
+  "image": "https://spinnerz.co.in/assets/images/hero-bags.jpg",
+  "root": "",
+  "bodyFile": "index.body.html",
+  "headFile": "index.head.html",
+  "tailFile": "index.tail.html"
+}

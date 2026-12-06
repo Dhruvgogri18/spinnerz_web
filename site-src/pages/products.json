@@ -1,0 +1,13 @@
+{
+  "source": "products.html",
+  "output": "products.html",
+  "title": "Hard Luggage, Backpacks & Vanity Cases | Spinnerz Globe",
+  "description": "Browse Spinnerz Globe's catalogue of hard luggage, soft luggage, backpacks, vanity cases and cabin luggage — available for bulk and corporate orders.",
+  "canonical": "https://spinnerz.co.in/products.html",
+  "ogType": "website",
+  "image": "https://spinnerz.co.in/assets/images/hero-bags.jpg",
+  "root": "",
+  "bodyFile": "products.body.html",
+  "headFile": "products.head.html",
+  "tailFile": "products.tail.html"
+}

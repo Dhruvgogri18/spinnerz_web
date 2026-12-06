@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-rose-gold.html",
+  "output": "products/spinnerz-trolley-rose-gold.html",
+  "title": "Spinnerz Trolley — Rose Gold — Hard Luggage | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Rose Gold: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley pairs. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-rose-gold.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-2-rose_gold-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-rose-gold.body.html",
+  "headFile": "products__spinnerz-trolley-rose-gold.head.html",
+  "tailFile": "products__spinnerz-trolley-rose-gold.tail.html"
+}

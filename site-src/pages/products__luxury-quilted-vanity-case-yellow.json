@@ -1,0 +1,13 @@
+{
+  "source": "products/luxury-quilted-vanity-case-yellow.html",
+  "output": "products/luxury-quilted-vanity-case-yellow.html",
+  "title": "Luxury Quilted Vanity Case — Yellow | Spinnerz Globe",
+  "description": "Luxury Quilted Vanity Case — Yellow: This quilted vanity case brings a soft, structured travel-cosmetics case to the. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/luxury-quilted-vanity-case-yellow.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/vc-yellow-front.jpg",
+  "root": "../",
+  "bodyFile": "products__luxury-quilted-vanity-case-yellow.body.html",
+  "headFile": "products__luxury-quilted-vanity-case-yellow.head.html",
+  "tailFile": "products__luxury-quilted-vanity-case-yellow.tail.html"
+}

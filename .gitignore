@@ -3,3 +3,26 @@
 
 # Local search audit outputs and snapshots
 search-work/
+
+# Generated static deployment output
+dist/
+
+# Node dependencies
+node_modules/
+
+# Logs and local environment files
+npm-debug.log*
+*.log
+.env
+.env.*
+!.env.example
+
+# Operating-system and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

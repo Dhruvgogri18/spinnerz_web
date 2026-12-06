@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-jet-black.html",
+  "output": "products/spinnerz-trolley-jet-black.html",
+  "title": "Spinnerz Trolley — Jet Black — Hard Luggage | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Jet Black: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley pairs. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-jet-black.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-black-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-jet-black.body.html",
+  "headFile": "products__spinnerz-trolley-jet-black.head.html",
+  "tailFile": "products__spinnerz-trolley-jet-black.tail.html"
+}

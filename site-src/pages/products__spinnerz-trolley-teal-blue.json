@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-teal-blue.html",
+  "output": "products/spinnerz-trolley-teal-blue.html",
+  "title": "Spinnerz Trolley — Teal Blue — Hard Luggage | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Teal Blue: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley pairs. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-teal-blue.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-blue-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-teal-blue.body.html",
+  "headFile": "products__spinnerz-trolley-teal-blue.head.html",
+  "tailFile": "products__spinnerz-trolley-teal-blue.tail.html"
+}

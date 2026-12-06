@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-backpack-blue.html",
+  "output": "products/spinnerz-backpack-blue.html",
+  "title": "Spinnerz Backpack — Blue — Backpacks | Spinnerz Globe",
+  "description": "Spinnerz Backpack — Blue: Built for daily commuting rather than travel, this ergonomic backpack pairs a padded. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-backpack-blue.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/bp-blue-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-backpack-blue.body.html",
+  "headFile": "products__spinnerz-backpack-blue.head.html",
+  "tailFile": "products__spinnerz-backpack-blue.tail.html"
+}

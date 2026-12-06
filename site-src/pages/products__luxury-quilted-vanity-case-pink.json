@@ -1,0 +1,13 @@
+{
+  "source": "products/luxury-quilted-vanity-case-pink.html",
+  "output": "products/luxury-quilted-vanity-case-pink.html",
+  "title": "Luxury Quilted Vanity Case — Pink | Spinnerz Globe",
+  "description": "Luxury Quilted Vanity Case — Pink: This quilted vanity case brings a soft, structured travel-cosmetics case to the. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/luxury-quilted-vanity-case-pink.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/vc-pink-front.jpg",
+  "root": "../",
+  "bodyFile": "products__luxury-quilted-vanity-case-pink.body.html",
+  "headFile": "products__luxury-quilted-vanity-case-pink.head.html",
+  "tailFile": "products__luxury-quilted-vanity-case-pink.tail.html"
+}

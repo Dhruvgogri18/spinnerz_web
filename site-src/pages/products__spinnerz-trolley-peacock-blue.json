@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-peacock-blue.html",
+  "output": "products/spinnerz-trolley-peacock-blue.html",
+  "title": "Spinnerz Trolley — Peacock Blue | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Peacock Blue: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-peacock-blue.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-2-peacock_blue-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-peacock-blue.body.html",
+  "headFile": "products__spinnerz-trolley-peacock-blue.head.html",
+  "tailFile": "products__spinnerz-trolley-peacock-blue.tail.html"
+}

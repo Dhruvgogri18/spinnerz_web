@@ -160,5 +160,16 @@ first, it will throw "getProducts is not defined" errors.
 | Data       | Browser localStorage |
 | Fonts      | Google Fonts (CDN) |
 
-No build tools, no npm, no frameworks — open any file in a text editor and
-start editing.
+The source templates are built with Node.js and do not require third-party packages:
+
+```bash
+npm run migrate   # one-time extraction of current pages into site-src/pages
+npm run build     # writes the deployable site to dist/
+npm run check     # validates generated links, metadata, and sitemap targets
+```
+
+Upload the contents of `dist/` to the web host. Edit shared navigation and footer files in
+`site-src/components/`, then run `npm run build` before deployment. The root HTML files are
+kept as a rollback copy while the template migration is verified.
+
+Node.js 18 or newer is required for the build scripts.

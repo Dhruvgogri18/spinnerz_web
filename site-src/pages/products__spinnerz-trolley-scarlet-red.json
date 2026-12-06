@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-scarlet-red.html",
+  "output": "products/spinnerz-trolley-scarlet-red.html",
+  "title": "Spinnerz Trolley — Scarlet Red | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Scarlet Red: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-scarlet-red.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-red-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-scarlet-red.body.html",
+  "headFile": "products__spinnerz-trolley-scarlet-red.head.html",
+  "tailFile": "products__spinnerz-trolley-scarlet-red.tail.html"
+}

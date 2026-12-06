@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-purple.html",
+  "output": "products/spinnerz-trolley-purple.html",
+  "title": "Spinnerz Trolley — Purple — Hard Luggage | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Purple: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley pairs. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-purple.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-3-purple-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-purple.body.html",
+  "headFile": "products__spinnerz-trolley-purple.head.html",
+  "tailFile": "products__spinnerz-trolley-purple.tail.html"
+}

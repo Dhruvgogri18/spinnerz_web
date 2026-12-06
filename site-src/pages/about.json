@@ -1,0 +1,13 @@
+{
+  "source": "about.html",
+  "output": "about.html",
+  "title": "About Us — Spinnerz Globe Pvt. Ltd.",
+  "description": "Learn about Spinnerz Globe — an India-based manufacturer and exporter of premium bags and luggage, built on decades of craftsmanship, scale, and reliable global export operations.",
+  "canonical": "https://spinnerz.co.in/about.html",
+  "ogType": "website",
+  "image": "https://spinnerz.co.in/assets/images/hero-bags.jpg",
+  "root": "",
+  "bodyFile": "about.body.html",
+  "headFile": "about.head.html",
+  "tailFile": "about.tail.html"
+}

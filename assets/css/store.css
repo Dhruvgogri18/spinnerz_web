@@ -46,6 +46,9 @@ body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0;}
 .mob-nav-links{list-style:none;padding:16px 0;flex:1;}
 .mob-nav-links li a{display:block;padding:14px 24px;font-size:13px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.65);text-decoration:none;border-left:3px solid transparent;transition:all .2s;}
 .mob-nav-links li a:hover{color:#fff;background:rgba(255,255,255,.05);border-left-color:var(--red);}
+.mob-nav-group > span{display:block;padding:14px 24px 8px;font-size:13px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:#fff;}
+.mob-sub-links{list-style:none;padding:0 0 8px 14px;}
+.mob-sub-links li a{padding:10px 24px;font-size:11px;letter-spacing:1.5px;color:rgba(255,255,255,.52);}
 .mob-panel-foot{padding:24px;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:16px;}
 .mob-wa-btn{display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;padding:12px 20px;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;transition:background .2s;}
 .mob-wa-btn:hover{background:var(--red-dark);}
@@ -68,6 +71,18 @@ nav.dark .nav-links a{color:rgba(255,255,255,.7);}
 .nav-links a:hover::after,.nav-links a.active::after{width:100%;}
 .nav-links a:hover{color:var(--red);}
 nav.dark .nav-links a:hover{color:#fff;}
+.nav-dropdown{position:relative;}
+.nav-dropdown-toggle{display:inline-flex;align-items:center;gap:6px;padding:0;border:0;background:none;color:var(--ink-mid);font:inherit;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:500;cursor:pointer!important;}
+nav.dark .nav-dropdown-toggle{color:rgba(255,255,255,.7);}
+.nav-dropdown-toggle span{font-size:14px;line-height:1;transition:transform .2s ease;}
+.nav-dropdown:hover .nav-dropdown-toggle span,.nav-dropdown:focus-within .nav-dropdown-toggle span{transform:rotate(180deg);}
+.nav-dropdown-menu{position:absolute;top:calc(100% + 18px);left:50%;min-width:230px;padding:8px 0;border:1px solid var(--border);background:var(--white);box-shadow:var(--shadow-md);list-style:none;opacity:0;visibility:hidden;transform:translate(-50%,-6px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease;}
+.nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.nav-dropdown-menu a{display:block;padding:11px 18px;white-space:nowrap;color:var(--ink-mid);font-size:11px;letter-spacing:1px;}
+.nav-dropdown-menu a:hover{background:var(--paper);color:var(--red);}
+nav.dark .nav-dropdown-menu{background:var(--navy);border-color:rgba(255,255,255,.12);}
+nav.dark .nav-dropdown-menu a{color:rgba(255,255,255,.75);}
+nav.dark .nav-dropdown-menu a:hover{background:rgba(255,255,255,.06);color:#fff;}
 .nav-right{display:flex;align-items:center;gap:14px;justify-self:end;}
 .nav-wa-btn{background:var(--red);color:#fff;padding:9px 20px;font-size:11px;font-family:var(--font-body);font-weight:600;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:background .2s;}
 .magnetic{transition:transform .25s cubic-bezier(.2,1,.3,1),background .2s,color .2s,border-color .2s;}

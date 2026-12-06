@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-navy-blue-set-4.html",
+  "output": "products/spinnerz-trolley-navy-blue-set-4.html",
+  "title": "Spinnerz Trolley — Navy Blue (Set 4) | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Navy Blue (Set 4): Built from impact- and scratch-resistant polypropylene, this hard-shell. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-navy-blue-set-4.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-3-navy_blue-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-navy-blue-set-4.body.html",
+  "headFile": "products__spinnerz-trolley-navy-blue-set-4.head.html",
+  "tailFile": "products__spinnerz-trolley-navy-blue-set-4.tail.html"
+}

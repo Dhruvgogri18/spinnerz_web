@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-greyish-blue.html",
+  "output": "products/spinnerz-trolley-greyish-blue.html",
+  "title": "Spinnerz Trolley — Greyish Blue | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Greyish Blue: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-greyish-blue.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-2-grey_blue-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-greyish-blue.body.html",
+  "headFile": "products__spinnerz-trolley-greyish-blue.head.html",
+  "tailFile": "products__spinnerz-trolley-greyish-blue.tail.html"
+}

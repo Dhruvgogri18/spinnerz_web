@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-soft-trolley-28-red.html",
+  "output": "products/spinnerz-soft-trolley-28-red.html",
+  "title": "Spinnerz Soft Trolley 28 — Red | Spinnerz Globe",
+  "description": "Spinnerz Soft Trolley 28 — Red: Built in durable, tear-resistant fabric rather than a hard shell, this soft-sided. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-soft-trolley-28-red.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/sl-red-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-soft-trolley-28-red.body.html",
+  "headFile": "products__spinnerz-soft-trolley-28-red.head.html",
+  "tailFile": "products__spinnerz-soft-trolley-28-red.tail.html"
+}

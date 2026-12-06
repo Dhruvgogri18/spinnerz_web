@@ -1,0 +1,13 @@
+{
+  "source": "products/luxury-quilted-vanity-case-black.html",
+  "output": "products/luxury-quilted-vanity-case-black.html",
+  "title": "Luxury Quilted Vanity Case — Black | Spinnerz Globe",
+  "description": "Luxury Quilted Vanity Case — Black: This quilted vanity case brings a soft, structured travel-cosmetics case to the. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/luxury-quilted-vanity-case-black.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/vc-black-front.jpg",
+  "root": "../",
+  "bodyFile": "products__luxury-quilted-vanity-case-black.body.html",
+  "headFile": "products__luxury-quilted-vanity-case-black.head.html",
+  "tailFile": "products__luxury-quilted-vanity-case-black.tail.html"
+}

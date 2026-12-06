@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-khaki.html",
+  "output": "products/spinnerz-trolley-khaki.html",
+  "title": "Spinnerz Trolley — Khaki — Hard Luggage | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Khaki: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley pairs dual. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-khaki.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/hl-3-khaki-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-khaki.body.html",
+  "headFile": "products__spinnerz-trolley-khaki.head.html",
+  "tailFile": "products__spinnerz-trolley-khaki.tail.html"
+}

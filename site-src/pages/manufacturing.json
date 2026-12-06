@@ -1,0 +1,13 @@
+{
+  "source": "manufacturing.html",
+  "output": "manufacturing.html",
+  "title": "Manufacturing — Spinnerz Globe Pvt. Ltd.",
+  "description": "Inside Spinnerz Globe's manufacturing operations — production capacity, quality control, and the process behind every premium bag and luggage piece we export.",
+  "canonical": "https://spinnerz.co.in/manufacturing.html",
+  "ogType": "website",
+  "image": "https://spinnerz.co.in/assets/images/hero-bags.jpg",
+  "root": "",
+  "bodyFile": "manufacturing.body.html",
+  "headFile": "manufacturing.head.html",
+  "tailFile": "manufacturing.tail.html"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-soft-trolley-28-brown.html",
+  "output": "products/spinnerz-soft-trolley-28-brown.html",
+  "title": "Spinnerz Soft Trolley 28 — Brown | Spinnerz Globe",
+  "description": "Spinnerz Soft Trolley 28 — Brown: Built in durable, tear-resistant fabric rather than a hard shell, this soft-sided. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-soft-trolley-28-brown.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/products/sl-brown-front.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-soft-trolley-28-brown.body.html",
+  "headFile": "products__spinnerz-soft-trolley-28-brown.head.html",
+  "tailFile": "products__spinnerz-soft-trolley-28-brown.tail.html"
+}

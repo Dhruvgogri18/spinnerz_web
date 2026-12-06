@@ -1,0 +1,13 @@
+{
+  "source": "products/spinnerz-trolley-graphite-silver.html",
+  "output": "products/spinnerz-trolley-graphite-silver.html",
+  "title": "Spinnerz Trolley — Graphite Silver | Spinnerz Globe",
+  "description": "Spinnerz Trolley — Graphite Silver: Built from impact- and scratch-resistant polypropylene, this hard-shell trolley. MOQ: 500 pcs, custom branding available.",
+  "canonical": "https://spinnerz.co.in/products/spinnerz-trolley-graphite-silver.html",
+  "ogType": "product",
+  "image": "https://spinnerz.co.in/assets/images/hero-bags.jpg",
+  "root": "../",
+  "bodyFile": "products__spinnerz-trolley-graphite-silver.body.html",
+  "headFile": "products__spinnerz-trolley-graphite-silver.head.html",
+  "tailFile": "products__spinnerz-trolley-graphite-silver.tail.html"
+}
