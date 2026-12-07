@@ -1,1 +1,13 @@
-
+<script>
+function openMobMenu(){
+  document.getElementById('mobPanel').classList.add('open');
+  document.getElementById('mobOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeMobMenu(){
+  document.getElementById('mobPanel').classList.remove('open');
+  document.getElementById('mobOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobMenu();});
+</script>
